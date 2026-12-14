@@ -1,0 +1,7 @@
+title = "Can 18 rankings of nine people give every trio each of its six orders exactly three times?"
+licence = "Apache-2.0"
+statements = "Rankings.Statements"
+roots = ["nine_in_18"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["Rankings"]
+report_to = "https://dmg.tuwien.ac.at/bgitten/Theses/iurlano.pdf"

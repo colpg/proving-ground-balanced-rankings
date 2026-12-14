@@ -1,0 +1,20 @@
+name = "balanced_rankings"
+defaultTargets = ["Rankings"]
+
+[[lean_lib]]
+name = "Rankings"
+
+[[lean_lib]]
+name = "Problems"
+globs = ["Problems.+"]
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+[[lean_lib]]
+name = "Cuts"
+globs = ["Cuts.+"]
+
+[[lean_lib]]
+name = "Checks"

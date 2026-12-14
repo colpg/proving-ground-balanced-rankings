@@ -1,0 +1,16 @@
+id = "nine_in_18"
+kind = "settle"
+theorem = "Rankings.nine_in_18"
+statement = "Rankings.nine_in_18.Statement"
+level = "hard"
+standing = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "This decides whether g(9,3) is 3 or 4. A yes needs just 18 rankings. A no must exclude every multiset, not only extensions of one example. Read each row from first to last. Row repetitions are allowed; relative order does not require adjacency."
+
+[source]
+id = "E. Iurlano, Scrambling permutations and related structures (2022), Problem 8.2.5"
+address = "https://dmg.tuwien.ac.at/bgitten/Theses/iurlano.pdf"
+in_words = "Does there exist a multiset of 18 permutations of 1 through 9 in which every ordered triple of distinct labels occurs as a subsequence in exactly 3 rows?"
+unsolved_as_of = 2026-12-14

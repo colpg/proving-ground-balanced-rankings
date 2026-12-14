@@ -1,0 +1,15 @@
+id = "eight_in_18"
+kind = "prove"
+theorem = "Rankings.eight_in_18"
+statement = "Rankings.eight_in_18.Statement"
+level = "warm-up"
+standing = "known"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "Known calibration, not a new result. See reference/proofs/eight_in_18.lean. Read each row from first to last. Row repetitions are allowed; relative order does not require adjacency."
+
+[source]
+id = "Na, Jedwab and Li, arXiv:2202.01948, Proposition 4.6(iii)"
+address = "https://arxiv.org/abs/2202.01948"
+in_words = "There exists a multiset of 18 permutations of 1 through 8 in which every ordered triple of distinct labels occurs as a subsequence in exactly 3 rows."
