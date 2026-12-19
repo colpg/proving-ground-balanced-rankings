@@ -59,9 +59,10 @@ exactly one of the 1,120 (A1) or 840 (B) rows the normal form allows. For D the 
 One more test (the counting clauses at nine labels against a direct count on 40 changed inputs) is not here: it carried two
 tables whose origin the author did not trace.
 
-## Two things it found that the note does not use
+## Two things it found that the note's formulas do not use
 
-Both by its own search without a solver; the author has not rerun them.
+Both by its own search without a solver. The author reran both from this directory and got the same counts
+(`t9.py 6 3 "(123)"`: no table; `t6.py 5 3 "(12)(34)" 0`: 2,776 tables with 2 self-mapped rows and 4,800 with 4).
 
 * No table of six labels in eighteen rows is closed under the renaming (123) with three labels fixed. A table on nine labels
   restricted to 1, 2, 3, 7, 8, 9 is such a table, so this excludes A2 and A3.

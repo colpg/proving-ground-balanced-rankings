@@ -137,8 +137,8 @@ self-mapped row 1 (48 cases).
   image. The independent search found small tables with self-mapped rows, and the case got its own encoder.
 * How much rests on the solver alone. The reviewing agent found, by exhaustive search without a solver, that restriction to
   six labels already excludes A2 and A3, and that restriction to five labels, with the parity count above, leaves only K = 2
-  and K = 4 in case D (`review/README.md`). I have not rerun those two searches. If they hold, what rests on the solver and
-  the proof checker alone is A1, B and D with K = 2 or 4.
+  and K = 4 in case D (`review/README.md`). I reran both searches from `review/` and got the same counts; each takes under a
+  second. So what rests on the solver and the proof checker alone is A1, B and D with K = 2 or 4: 91 of the 102 formulas.
 
 ## Replay
 
