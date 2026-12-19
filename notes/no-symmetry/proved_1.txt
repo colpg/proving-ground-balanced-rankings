@@ -1,0 +1,24 @@
+n9_C | solver rc=20 | proof 360014 bytes | s VERIFIED | 0.179 seconds | cnf sha256 712a11f6d009818a220d3fc0b78205ff5d3653f48053d5768280d84d561c1118
+n9_A2 | solver rc=20 | proof 259637 bytes | s VERIFIED | 0.291 seconds | cnf sha256 d7cbbd7a610bd3479b2fb73e5d82654d0741aeec3933d9ae701a9ebe0597d063
+n9_A3 | solver rc=20 | proof 1050205 bytes | s VERIFIED | 0.440 seconds | cnf sha256 4191c22a4c679d477495683cc8acf32b6a6f0f5c62138400b8e5f5c606d36d3e
+c3_A1_243 | solver rc=20 | proof 2325084 bytes | s VERIFIED | 3.468 seconds | cnf sha256 40a3c8bcd446bc5712cbc09028e4f40cd683b437c9578493cbf018d6d4a31cc7
+c3_A1_234 | solver rc=20 | proof 4509643 bytes | s VERIFIED | 9.071 seconds | cnf sha256 65eb0cdb4b222b00a0c626e694b52d5acb7c7631794332dd3ea736a85df63bc9
+c3_A1_245 | solver rc=20 | proof 5520016 bytes | s VERIFIED | 11.654 seconds | cnf sha256 7a675f55966568545ea9d01892deda0be2d2ec80f08e43157e0255d20096029d
+c3_A1_246 | solver rc=20 | proof 5814215 bytes | s VERIFIED | 11.689 seconds | cnf sha256 4776363bac0c7ff06796fb2c8c4e392769671a0144853c4b3157f0d83b84e743
+c3_A1_423 | solver rc=20 | proof 2962422 bytes | s VERIFIED | 3.790 seconds | cnf sha256 b801becad4672ab0ede0cdb4065081e617dc285044d075521f0be58a2c86a36f
+c3_A1_425 | solver rc=20 | proof 3386727 bytes | s VERIFIED | 5.263 seconds | cnf sha256 e9deeb659279fbd5fafaaeab01ea494e5963003b1ea59b50a9c83a170dd16bbd
+c3_A1_426 | solver rc=20 | proof 4826059 bytes | s VERIFIED | 9.276 seconds | cnf sha256 1e703b1292cc338f27f8e941c77696fe48297edb1e2d3a9f36bb60c4343e29fe
+c3_A1_247 | solver rc=20 | proof 11095688 bytes | s VERIFIED | 33.615 seconds | cnf sha256 ae2dcbe73be7a1917f20ba64e6c4c831eed514a8a762d30b1a3ef8a3ba36198a
+c3_A1_427 | solver rc=20 | proof 5481902 bytes | s VERIFIED | 12.922 seconds | cnf sha256 86a0c7a9b340e7867387f233f0db915f7fa3214c01e59b15a92c673ded4d2bb7
+c3_A1_452 | solver rc=20 | proof 4458422 bytes | s VERIFIED | 7.973 seconds | cnf sha256 b0b0e472549656fd210d3ea920f405634a3e687183aefa52a3eeaa7576455efb
+c3_A1_456 | solver rc=20 | proof 5024089 bytes | s VERIFIED | 8.983 seconds | cnf sha256 0a880f7317daf4be5b9af3148b8741b63e56a48d80b6871f23fc406566656aed
+c3_A1_462 | solver rc=20 | proof 4087646 bytes | s VERIFIED | 7.014 seconds | cnf sha256 6b42b26d1b8d1ecf776616dba1be7205746f59d1143c9503783342e168486ce5
+c3_A1_457 | solver rc=20 | proof 10322833 bytes | s VERIFIED | 25.913 seconds | cnf sha256 de8db755f0092855a9771a92c08894a6275f6600aba0567bbf83cc9ae564de0e
+c3_A1_465 | solver rc=20 | proof 6131443 bytes | s VERIFIED | 9.308 seconds | cnf sha256 fc9f6b784ff02b0aac3a06c99faaf5e5d93f0519c5b35a162028efe5eefb1c0c
+c3_A1_472 | solver rc=20 | proof 5006462 bytes | s VERIFIED | 11.429 seconds | cnf sha256 1d51ee260952251e4bba412e563eb4b411dbbeb5be8e08fb941cb181fdd35e4b
+c3_A1_467 | solver rc=20 | proof 8772436 bytes | s VERIFIED | 26.353 seconds | cnf sha256 30c97ede9798920c3e3f0380a5e573e8a2c4d45fca8104a4bf251f947609f418
+c3_A1_475 | solver rc=20 | proof 9769369 bytes | s VERIFIED | 23.260 seconds | cnf sha256 08c13a061f5143e0c2b33a837712015666b006c189be592c893af7ecced91f3a
+c3_A1_476 | solver rc=20 | proof 10634132 bytes | s VERIFIED | 36.991 seconds | cnf sha256 82afcdfc3411d636d03ccb50ada4b8a2a6718ea3b021af7b785d0f06e155bf92
+c3_A1_478 | solver rc=20 | proof 10704989 bytes | s VERIFIED | 35.541 seconds | cnf sha256 606cb6c2651016f33c863b3ecac56aea887246d6cef8e414bff2f11fbe8bd841
+c3_A1_479 | solver rc=20 | proof 11518560 bytes | s VERIFIED | 23.680 seconds | cnf sha256 2751f8d82ca31af051c851b00230781648c5792dc9a8a45907d7415164077ab0
+done 14:45:44

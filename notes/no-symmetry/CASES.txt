@@ -1,0 +1,218 @@
+## C: reversal alone
+# as run: run.sh .. 9 3 "id" 1 --fix-first --orient --lex
+n9_C            enc.py 9 3 id 1 cnf/n9_C.cnf --fix-first --orient --lex
+n9_C           refuted  proof      360014 bytes  drat-trim VERIFIED in      0.2 s  vars 21492 clauses 77654  sha256 712a11f6d009818a220d3fc0b78205ff5d3653f48053d5768280d84d561c1118
+## A3: s = (123)
+# as run: run.sh .. 9 3 "(123)" 0 --lex
+n9_A3           enc.py 9 3 (123) 0 cnf/n9_A3.cnf --lex
+n9_A3          refuted  proof     1050205 bytes  drat-trim VERIFIED in      0.4 s  vars 12940 clauses 46451  sha256 4191c22a4c679d477495683cc8acf32b6a6f0f5c62138400b8e5f5c606d36d3e
+## A2: s = (123)(456)
+# as run: run.sh .. 9 3 "(123)(456)" 0 --lex
+n9_A2           enc.py 9 3 (123)(456) 0 cnf/n9_A2.cnf --lex
+n9_A2          refuted  proof      259637 bytes  drat-trim VERIFIED in      0.3 s  vars 14270 clauses 51543  sha256 d7cbbd7a610bd3479b2fb73e5d82654d0741aeec3933d9ae701a9ebe0597d063
+## A1: s = (123)(456)(789)
+# as run: run.sh .. 9 3 "(123)(456)(789)" 0 --lex --pairs --rep --p0 --prefix=CASE
+c3_A1_234       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_234.cnf --lex --pairs --rep --p0 --prefix=2,3,4
+c3_A1_234      refuted  proof     4509643 bytes  drat-trim VERIFIED in      9.1 s  vars 17520 clauses 63936  sha256 65eb0cdb4b222b00a0c626e694b52d5acb7c7631794332dd3ea736a85df63bc9
+c3_A1_243       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_243.cnf --lex --pairs --rep --p0 --prefix=2,4,3
+c3_A1_243      refuted  proof     2325084 bytes  drat-trim VERIFIED in      3.5 s  vars 17520 clauses 63936  sha256 40a3c8bcd446bc5712cbc09028e4f40cd683b437c9578493cbf018d6d4a31cc7
+c3_A1_245       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_245.cnf --lex --pairs --rep --p0 --prefix=2,4,5
+c3_A1_245      refuted  proof     5520016 bytes  drat-trim VERIFIED in     11.7 s  vars 17520 clauses 63936  sha256 7a675f55966568545ea9d01892deda0be2d2ec80f08e43157e0255d20096029d
+c3_A1_246       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_246.cnf --lex --pairs --rep --p0 --prefix=2,4,6
+c3_A1_246      refuted  proof     5814215 bytes  drat-trim VERIFIED in     11.7 s  vars 17520 clauses 63936  sha256 4776363bac0c7ff06796fb2c8c4e392769671a0144853c4b3157f0d83b84e743
+c3_A1_247       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_247.cnf --lex --pairs --rep --p0 --prefix=2,4,7
+c3_A1_247      refuted  proof    11095688 bytes  drat-trim VERIFIED in     33.6 s  vars 17520 clauses 63936  sha256 ae2dcbe73be7a1917f20ba64e6c4c831eed514a8a762d30b1a3ef8a3ba36198a
+c3_A1_423       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_423.cnf --lex --pairs --rep --p0 --prefix=4,2,3
+c3_A1_423      refuted  proof     2962422 bytes  drat-trim VERIFIED in      3.8 s  vars 17520 clauses 63936  sha256 b801becad4672ab0ede0cdb4065081e617dc285044d075521f0be58a2c86a36f
+c3_A1_425       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_425.cnf --lex --pairs --rep --p0 --prefix=4,2,5
+c3_A1_425      refuted  proof     3386727 bytes  drat-trim VERIFIED in      5.3 s  vars 17520 clauses 63936  sha256 e9deeb659279fbd5fafaaeab01ea494e5963003b1ea59b50a9c83a170dd16bbd
+c3_A1_426       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_426.cnf --lex --pairs --rep --p0 --prefix=4,2,6
+c3_A1_426      refuted  proof     4826059 bytes  drat-trim VERIFIED in      9.3 s  vars 17520 clauses 63936  sha256 1e703b1292cc338f27f8e941c77696fe48297edb1e2d3a9f36bb60c4343e29fe
+c3_A1_427       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_427.cnf --lex --pairs --rep --p0 --prefix=4,2,7
+c3_A1_427      refuted  proof     5481902 bytes  drat-trim VERIFIED in     12.9 s  vars 17520 clauses 63936  sha256 86a0c7a9b340e7867387f233f0db915f7fa3214c01e59b15a92c673ded4d2bb7
+c3_A1_452       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_452.cnf --lex --pairs --rep --p0 --prefix=4,5,2
+c3_A1_452      refuted  proof     4458422 bytes  drat-trim VERIFIED in      8.0 s  vars 17520 clauses 63936  sha256 b0b0e472549656fd210d3ea920f405634a3e687183aefa52a3eeaa7576455efb
+c3_A1_456       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_456.cnf --lex --pairs --rep --p0 --prefix=4,5,6
+c3_A1_456      refuted  proof     5024089 bytes  drat-trim VERIFIED in      9.0 s  vars 17520 clauses 63936  sha256 0a880f7317daf4be5b9af3148b8741b63e56a48d80b6871f23fc406566656aed
+c3_A1_457       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_457.cnf --lex --pairs --rep --p0 --prefix=4,5,7
+c3_A1_457      refuted  proof    10322833 bytes  drat-trim VERIFIED in     25.9 s  vars 17520 clauses 63936  sha256 de8db755f0092855a9771a92c08894a6275f6600aba0567bbf83cc9ae564de0e
+c3_A1_462       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_462.cnf --lex --pairs --rep --p0 --prefix=4,6,2
+c3_A1_462      refuted  proof     4087646 bytes  drat-trim VERIFIED in      7.0 s  vars 17520 clauses 63936  sha256 6b42b26d1b8d1ecf776616dba1be7205746f59d1143c9503783342e168486ce5
+c3_A1_465       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_465.cnf --lex --pairs --rep --p0 --prefix=4,6,5
+c3_A1_465      refuted  proof     6131443 bytes  drat-trim VERIFIED in      9.3 s  vars 17520 clauses 63936  sha256 fc9f6b784ff02b0aac3a06c99faaf5e5d93f0519c5b35a162028efe5eefb1c0c
+c3_A1_467       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_467.cnf --lex --pairs --rep --p0 --prefix=4,6,7
+c3_A1_467      refuted  proof     8772436 bytes  drat-trim VERIFIED in     26.4 s  vars 17520 clauses 63936  sha256 30c97ede9798920c3e3f0380a5e573e8a2c4d45fca8104a4bf251f947609f418
+c3_A1_472       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_472.cnf --lex --pairs --rep --p0 --prefix=4,7,2
+c3_A1_472      refuted  proof     5006462 bytes  drat-trim VERIFIED in     11.4 s  vars 17520 clauses 63936  sha256 1d51ee260952251e4bba412e563eb4b411dbbeb5be8e08fb941cb181fdd35e4b
+c3_A1_475       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_475.cnf --lex --pairs --rep --p0 --prefix=4,7,5
+c3_A1_475      refuted  proof     9769369 bytes  drat-trim VERIFIED in     23.3 s  vars 17520 clauses 63936  sha256 08c13a061f5143e0c2b33a837712015666b006c189be592c893af7ecced91f3a
+c3_A1_476       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_476.cnf --lex --pairs --rep --p0 --prefix=4,7,6
+c3_A1_476      refuted  proof    10634132 bytes  drat-trim VERIFIED in     37.0 s  vars 17520 clauses 63936  sha256 82afcdfc3411d636d03ccb50ada4b8a2a6718ea3b021af7b785d0f06e155bf92
+c3_A1_478       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_478.cnf --lex --pairs --rep --p0 --prefix=4,7,8
+c3_A1_478      refuted  proof    10704989 bytes  drat-trim VERIFIED in     35.5 s  vars 17520 clauses 63936  sha256 606cb6c2651016f33c863b3ecac56aea887246d6cef8e414bff2f11fbe8bd841
+c3_A1_479       enc.py 9 3 (123)(456)(789) 0 cnf/c3_A1_479.cnf --lex --pairs --rep --p0 --prefix=4,7,9
+c3_A1_479      refuted  proof    11518560 bytes  drat-trim VERIFIED in     23.7 s  vars 17520 clauses 63936  sha256 2751f8d82ca31af051c851b00230781648c5792dc9a8a45907d7415164077ab0
+## B: s = (12)(34)(56)(78)
+# as run: run.sh .. 9 3 "(12)(34)(56)(78)" 0 --lex --pairs --rep --p0 --prefix=CASE
+c3_B_234        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_234.cnf --lex --pairs --rep --p0 --prefix=2,3,4
+c3_B_234       refuted  proof     4047536 bytes  drat-trim VERIFIED in      4.6 s  vars 26316 clauses 96089  sha256 c7eb1b0bb98e81ba997c3542a71e7595d05c65c928d8764ad8742f69195a6c04
+c3_B_235        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_235.cnf --lex --pairs --rep --p0 --prefix=2,3,5
+c3_B_235       refuted  proof    90846343 bytes  drat-trim VERIFIED in    693.3 s  vars 26316 clauses 96089  sha256 5c73c7b654bb33be1bd23d338e88c9c23a59d97360413a2b53fe7c78238d5fe3
+c3_B_239        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_239.cnf --lex --pairs --rep --p0 --prefix=2,3,9
+c3_B_239       refuted  proof     5527912 bytes  drat-trim VERIFIED in      4.4 s  vars 26316 clauses 96089  sha256 0b9d53823d830b25ba52c328c100a59e5c999a7fd6964c6ae8428a63f9ef257e
+c3_B_293        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_293.cnf --lex --pairs --rep --p0 --prefix=2,9,3
+c3_B_293       refuted  proof     3907531 bytes  drat-trim VERIFIED in      2.4 s  vars 26316 clauses 96089  sha256 8a7b890f15239613b0b8648913d1cbfe35f6d72a47f8b623dc53287b387d135f
+c3_B_324        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_324.cnf --lex --pairs --rep --p0 --prefix=3,2,4
+c3_B_324       refuted  proof    39542747 bytes  drat-trim VERIFIED in    159.3 s  vars 26316 clauses 96089  sha256 e257f7adfee0781ace0b4bbb5d4114e58527f79a561ebdd4a6ff366f9bbf5892
+c3_B_325        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_325.cnf --lex --pairs --rep --p0 --prefix=3,2,5
+c3_B_325       refuted  proof    63758554 bytes  drat-trim VERIFIED in    314.4 s  vars 26316 clauses 96089  sha256 5d81f559db0612260177a686f09ea6e049f724775fc499764366b794e18692c7
+c3_B_329        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_329.cnf --lex --pairs --rep --p0 --prefix=3,2,9
+c3_B_329       refuted  proof     5262497 bytes  drat-trim VERIFIED in      3.3 s  vars 26316 clauses 96089  sha256 22eb3305ff21b8820e6c5bf70e87d2fbbf8106c63725ecd77d86e4d8de08ede7
+c3_B_342        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_342.cnf --lex --pairs --rep --p0 --prefix=3,4,2
+c3_B_342       refuted  proof    33180720 bytes  drat-trim VERIFIED in    158.5 s  vars 26316 clauses 96089  sha256 f4417b78f86624ef417dcfac5904325b464ab57fdbe9555a49630c0580326eeb
+c3_B_345        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_345.cnf --lex --pairs --rep --p0 --prefix=3,4,5
+c3_B_345       refuted  proof    73684984 bytes  drat-trim VERIFIED in    387.1 s  vars 26316 clauses 96089  sha256 0dd0bdb7373fabba2498a34115356bab183e431c2fc0e3ccc591c5d3093c1786
+c3_B_349        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_349.cnf --lex --pairs --rep --p0 --prefix=3,4,9
+c3_B_349       refuted  proof     7576619 bytes  drat-trim VERIFIED in      6.6 s  vars 26316 clauses 96089  sha256 fafd09ee3d142f81a09ba07a09ccb15d5abc739e7f111bfe8b23d8e1c03f2d3b
+c3_B_352        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_352.cnf --lex --pairs --rep --p0 --prefix=3,5,2
+c3_B_352       refuted  proof    36388609 bytes  drat-trim VERIFIED in    168.9 s  vars 26316 clauses 96089  sha256 ec44836d342bf99e05305762b4177d5b4b352800724d103cbab8b38194ff2d17
+c3_B_354        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_354.cnf --lex --pairs --rep --p0 --prefix=3,5,4
+c3_B_354       refuted  proof    61344284 bytes  drat-trim VERIFIED in    199.8 s  vars 26316 clauses 96089  sha256 1e02b556225702ad50ebcff37ca246a72608fcada938b17e97a384bb0eea9604
+c3_B_356        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_356.cnf --lex --pairs --rep --p0 --prefix=3,5,6
+c3_B_356       refuted  proof    38773459 bytes  drat-trim VERIFIED in    103.3 s  vars 26316 clauses 96089  sha256 0d1420f798ee09212c230bbee9cbc4d0d24b93ea36ece35a1def0c7d00efefe7
+c3_B_357        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_357.cnf --lex --pairs --rep --p0 --prefix=3,5,7
+c3_B_357       refuted  proof    73265982 bytes  drat-trim VERIFIED in    211.5 s  vars 26316 clauses 96089  sha256 53066f907002c339ee6a543b245ddcb052947ef5947ba49dc853dd3a18f8d295
+c3_B_359        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_359.cnf --lex --pairs --rep --p0 --prefix=3,5,9
+c3_B_359       refuted  proof     3917657 bytes  drat-trim VERIFIED in      1.5 s  vars 26316 clauses 96089  sha256 98c212bc03553a4afa21126911cd7ef4818d9c1051d5e65ff6358209d8bd6b0c
+c3_B_392        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_392.cnf --lex --pairs --rep --p0 --prefix=3,9,2
+c3_B_392       refuted  proof    41028663 bytes  drat-trim VERIFIED in     99.7 s  vars 26316 clauses 96089  sha256 beb6231273f8dc7a65720de8e8a62b78b205004db695412381e4e2e236a8adf3
+c3_B_394        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_394.cnf --lex --pairs --rep --p0 --prefix=3,9,4
+c3_B_394       refuted  proof    55380226 bytes  drat-trim VERIFIED in     88.6 s  vars 26316 clauses 96089  sha256 5fc503c660a830f9ebc36ff0bc14d7866c359c00f6e0b5524b8d3880e05ca6fb
+c3_B_395        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_395.cnf --lex --pairs --rep --p0 --prefix=3,9,5
+c3_B_395       refuted  proof    76321374 bytes  drat-trim VERIFIED in    143.3 s  vars 26316 clauses 96089  sha256 91184b6d403450e30b3cbef109bc615958a514e66e7263ee7b0a5a04b93d408d
+c3_B_923        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_923.cnf --lex --pairs --rep --p0 --prefix=9,2,3
+c3_B_923       refuted  proof    77734378 bytes  drat-trim VERIFIED in    169.2 s  vars 26316 clauses 96089  sha256 cc68ed224ed52f068a9e1f6469d60941750716cc8dbf3e5a844de42fd9e39bc2
+c3_B_932        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_932.cnf --lex --pairs --rep --p0 --prefix=9,3,2
+c3_B_932       refuted  proof    48131737 bytes  drat-trim VERIFIED in     73.8 s  vars 26316 clauses 96089  sha256 ac3958c459667cd4b6cfd46f01d4e720c7774d17c18f0b2a1bae2906e938a0c6
+c3_B_934        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_934.cnf --lex --pairs --rep --p0 --prefix=9,3,4
+c3_B_934       refuted  proof    78642384 bytes  drat-trim VERIFIED in    129.9 s  vars 26316 clauses 96089  sha256 cc2c4a5fff2c6514e6f9a716eeba737f2133f8cfd5783888777f013a5184a52a
+c3_B_935        enc.py 9 3 (12)(34)(56)(78) 0 cnf/c3_B_935.cnf --lex --pairs --rep --p0 --prefix=9,3,5
+c3_B_935       refuted  proof   102061233 bytes  drat-trim VERIFIED in    175.7 s  vars 26316 clauses 96089  sha256 8723d031fc96d0c202cbbcbba9520bce6f00f09bf757b94b6f2037cf77fe00db
+## D: s = (12)(34)(56)(78) with reversal, K other than 4
+# as run: rund.sh .. 9 3 "(12)(34)(56)(78)" K --lex [--fix0] --half --pairs
+n9_D_0          encd.py 9 3 (12)(34)(56)(78) 0 cnf/n9_D_0.cnf --lex --half --pairs
+n9_D_0         refuted  proof       20890 bytes  drat-trim VERIFIED in      0.3 s  vars 27148 clauses 99281  sha256 e6e941bd29277c0828d804d0030c0679f59f847e068deaee7c8e2b01221da963
+n9_D_2          encd.py 9 3 (12)(34)(56)(78) 2 cnf/n9_D_2.cnf --lex --fix0 --half --pairs
+n9_D_2         refuted  proof     2681183 bytes  drat-trim VERIFIED in      1.8 s  vars 27652 clauses 101037  sha256 d8c08f206fd865535f6eaa0e12614a1058ff306ae57aa145223f1b3168535c64
+n9_D_6          encd.py 9 3 (12)(34)(56)(78) 6 cnf/n9_D_6.cnf --lex --fix0 --half --pairs
+n9_D_6         refuted  proof      359092 bytes  drat-trim VERIFIED in      0.2 s  vars 28804 clauses 105337  sha256 8930fa57d86e50297e068d0c3d4682aa536f044f53cb89ad07d8e1c4ad2145c8
+n9_D_8          encd.py 9 3 (12)(34)(56)(78) 8 cnf/n9_D_8.cnf --lex --fix0 --half --pairs
+n9_D_8         refuted  proof       32418 bytes  drat-trim VERIFIED in      0.2 s  vars 29380 clauses 107487  sha256 2bc8295b7d7fa8f47af33cb986a3e2bc294f86ea51caea80c99e5790ac0be52b
+n9_D_10         encd.py 9 3 (12)(34)(56)(78) 10 cnf/n9_D_10.cnf --lex --fix0 --half --pairs
+n9_D_10        refuted  proof       30378 bytes  drat-trim VERIFIED in      0.3 s  vars 29956 clauses 109637  sha256 089bcd715f8a57fc5b55543499ae4daef7b5a66348be6914f982d51ac438a450
+n9_D_12         encd.py 9 3 (12)(34)(56)(78) 12 cnf/n9_D_12.cnf --lex --fix0 --half --pairs
+n9_D_12        refuted  proof       30564 bytes  drat-trim VERIFIED in      0.2 s  vars 30532 clauses 111787  sha256 5a9db0e2f8dca86ddc14a3082cce85fbe62a924b3e2f38053a08c51ff7956d54
+n9_D_14         encd.py 9 3 (12)(34)(56)(78) 14 cnf/n9_D_14.cnf --lex --fix0 --half --pairs
+n9_D_14        refuted  proof       30594 bytes  drat-trim VERIFIED in      0.5 s  vars 31108 clauses 113937  sha256 2cd5887a2f555756705876f1d592a06637047538dc27b454f0193db446ff76ea
+n9_D_16         encd.py 9 3 (12)(34)(56)(78) 16 cnf/n9_D_16.cnf --lex --fix0 --half --pairs
+n9_D_16        refuted  proof       30990 bytes  drat-trim VERIFIED in      1.3 s  vars 31684 clauses 116087  sha256 1cae0439387d5a7bed6f86b4803fbd6ab5975ecc4d470ba5959154c25e9e1340
+n9_D_18         encd.py 9 3 (12)(34)(56)(78) 18 cnf/n9_D_18.cnf --lex --fix0 --half --pairs
+n9_D_18        refuted  proof       30891 bytes  drat-trim VERIFIED in      0.4 s  vars 32296 clauses 118452  sha256 4b7eeacdca3dc3fa0d18b50dd187afc53fd37a21a8e3985a482aacf70bdb9a8b
+## D with K = 4
+# as run: rund.sh .. 9 3 "(12)(34)(56)(78)" 4 --lex --fix0 --half --pairs --row1=CASE
+c2_D4_13        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_13.cnf --lex --fix0 --half --pairs --row1=1,3
+c2_D4_13       refuted  proof    11298328 bytes  drat-trim VERIFIED in     31.1 s  vars 28228 clauses 103202  sha256 87a1bbc85454fe578f793b00e862759a96b1435e5537d495756282782ab9192f
+c2_D4_14        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_14.cnf --lex --fix0 --half --pairs --row1=1,4
+c2_D4_14       refuted  proof    27893993 bytes  drat-trim VERIFIED in    145.9 s  vars 28228 clauses 103202  sha256 9de54a1cc71eb87a98101acbf8d8672e137be7f7a9bbdf09871d88326de9b3c5
+c2_D4_15        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_15.cnf --lex --fix0 --half --pairs --row1=1,5
+c2_D4_15       refuted  proof    12690124 bytes  drat-trim VERIFIED in     41.5 s  vars 28228 clauses 103202  sha256 5d6669f51dde407fd6997ede922f8eb7313abf67309e9a1046b45540dd1d9109
+c2_D4_16        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_16.cnf --lex --fix0 --half --pairs --row1=1,6
+c2_D4_16       refuted  proof    24970928 bytes  drat-trim VERIFIED in    105.2 s  vars 28228 clauses 103202  sha256 837f38a371bda59a5c9b619f71ee36a0b1c6be4cb54d38643d7118b9dd84a946
+c2_D4_17        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_17.cnf --lex --fix0 --half --pairs --row1=1,7
+c2_D4_17       refuted  proof    18373971 bytes  drat-trim VERIFIED in     64.7 s  vars 28228 clauses 103202  sha256 4447ff9b71c72d4cdb3352d9ec878244d7f200a678512556b7a59efe11f61c35
+c2_D4_18        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_18.cnf --lex --fix0 --half --pairs --row1=1,8
+c2_D4_18       refuted  proof    29209487 bytes  drat-trim VERIFIED in    124.2 s  vars 28228 clauses 103202  sha256 50d83681debbbb28d164da71eba2502978addff57c8a0570298ea75d8187cf90
+c2_D4_23        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_23.cnf --lex --fix0 --half --pairs --row1=2,3
+c2_D4_23       refuted  proof     3122665 bytes  drat-trim VERIFIED in      3.4 s  vars 28228 clauses 103202  sha256 fa0a233890d9cc884f0f17303b6be6e0163755c5b34c3f6b37dcb64385b65545
+c2_D4_24        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_24.cnf --lex --fix0 --half --pairs --row1=2,4
+c2_D4_24       refuted  proof       65796 bytes  drat-trim VERIFIED in      0.1 s  vars 28228 clauses 103202  sha256 2b00ca026ed3218f38eac01a09e834e8766fc7ec138a24f0278c31bbb62a4e05
+c2_D4_25        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_25.cnf --lex --fix0 --half --pairs --row1=2,5
+c2_D4_25       refuted  proof      564927 bytes  drat-trim VERIFIED in      0.7 s  vars 28228 clauses 103202  sha256 a016bdacb3d4beef29e4a856cf13ab21afc2c005717f94c7891f50a0368fbc10
+c2_D4_26        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_26.cnf --lex --fix0 --half --pairs --row1=2,6
+c2_D4_26       refuted  proof     3135396 bytes  drat-trim VERIFIED in      4.3 s  vars 28228 clauses 103202  sha256 e4e1f9262ab0edf67366df50777a61cbb7e7fa64788144972257b5fe16980d78
+c2_D4_27        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_27.cnf --lex --fix0 --half --pairs --row1=2,7
+c2_D4_27       refuted  proof     3038651 bytes  drat-trim VERIFIED in      4.0 s  vars 28228 clauses 103202  sha256 581f4aa689ab4eed469173aa43450f352fda67db85e2431c591ca9d4107d53c4
+c2_D4_28        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_28.cnf --lex --fix0 --half --pairs --row1=2,8
+c2_D4_28       refuted  proof     3408729 bytes  drat-trim VERIFIED in      5.2 s  vars 28228 clauses 103202  sha256 1b8f578243cce120d0a4a01644291f1ec1ca5003b316a1a0863c4976d6b46527
+c2_D4_31        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_31.cnf --lex --fix0 --half --pairs --row1=3,1
+c2_D4_31       refuted  proof      415548 bytes  drat-trim VERIFIED in      0.4 s  vars 28228 clauses 103202  sha256 f28c97d5d53e032635df41a2add6792361a46ac1fa29c19828ae0340e60a5496
+c2_D4_32        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_32.cnf --lex --fix0 --half --pairs --row1=3,2
+c2_D4_32       refuted  proof     8708469 bytes  drat-trim VERIFIED in     19.9 s  vars 28228 clauses 103202  sha256 eda7e3a424fd61ea9cb85d8efdc8ca7375b6a0d52cd20f934d1c0c5163cabdf5
+c2_D4_35        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_35.cnf --lex --fix0 --half --pairs --row1=3,5
+c2_D4_35       refuted  proof     7216677 bytes  drat-trim VERIFIED in     15.7 s  vars 28228 clauses 103202  sha256 6814f8f45a9e20be5ea6550bd6dfc0b4c159cb19f9b6a359fcbf941661152327
+c2_D4_36        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_36.cnf --lex --fix0 --half --pairs --row1=3,6
+c2_D4_36       refuted  proof     7629304 bytes  drat-trim VERIFIED in     12.8 s  vars 28228 clauses 103202  sha256 19cb849ccf94dbb8aeebc9eb1bf0dccfbc02239ee0d1ada70608d69d221db9d6
+c2_D4_37        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_37.cnf --lex --fix0 --half --pairs --row1=3,7
+c2_D4_37       refuted  proof     8205697 bytes  drat-trim VERIFIED in     12.4 s  vars 28228 clauses 103202  sha256 e88564bcf87f18b8d0bce86b15330933597d8fbc52a2458fe013cf3b0fa2b97f
+c2_D4_38        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_38.cnf --lex --fix0 --half --pairs --row1=3,8
+c2_D4_38       refuted  proof     6762970 bytes  drat-trim VERIFIED in     10.9 s  vars 28228 clauses 103202  sha256 c7bb449b2a7e84d65d03969f0adec474bdb313c0b450e1c0d0a19df687c70d59
+c2_D4_41        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_41.cnf --lex --fix0 --half --pairs --row1=4,1
+c2_D4_41       refuted  proof    13711338 bytes  drat-trim VERIFIED in     39.8 s  vars 28228 clauses 103202  sha256 37ae4aae6758059f6e2f078878d566c4d418b44a9640ef080cea5b78bb0396f9
+c2_D4_42        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_42.cnf --lex --fix0 --half --pairs --row1=4,2
+c2_D4_42       refuted  proof    18349463 bytes  drat-trim VERIFIED in     81.5 s  vars 28228 clauses 103202  sha256 93559b42ddd4f269c0b742250cc5285cba900b1570682355f4fdfe0509e2bc14
+c2_D4_45        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_45.cnf --lex --fix0 --half --pairs --row1=4,5
+c2_D4_45       refuted  proof    28261075 bytes  drat-trim VERIFIED in    117.8 s  vars 28228 clauses 103202  sha256 7ae7b5f9195b96835841762c24461aa0a226ea4e3f386846b21c82b8db9fd3b4
+c2_D4_46        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_46.cnf --lex --fix0 --half --pairs --row1=4,6
+c2_D4_46       refuted  proof    12683232 bytes  drat-trim VERIFIED in     48.8 s  vars 28228 clauses 103202  sha256 abf9350d779a4c825aadc653909fb4482fe1c2ccf066a236038fa50f5c86c67c
+c2_D4_47        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_47.cnf --lex --fix0 --half --pairs --row1=4,7
+c2_D4_47       refuted  proof    32746765 bytes  drat-trim VERIFIED in    148.9 s  vars 28228 clauses 103202  sha256 50cd901053dc1b48d6f11beff7ccabda9fe66e59b4bf90e4baf3598e6c56e30e
+c2_D4_48        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_48.cnf --lex --fix0 --half --pairs --row1=4,8
+c2_D4_48       refuted  proof    14136857 bytes  drat-trim VERIFIED in     40.8 s  vars 28228 clauses 103202  sha256 2a6a9f0a3e57ba5108ad9af074693cd8ec1fc75a945b9bc69037a6b3dfb9e447
+c2_D4_51        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_51.cnf --lex --fix0 --half --pairs --row1=5,1
+c2_D4_51       refuted  proof    14337277 bytes  drat-trim VERIFIED in     47.5 s  vars 28228 clauses 103202  sha256 91d74053db65a865f248350f0e3ef5ebd37af05da8f63ce5724e27b66c84a855
+c2_D4_52        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_52.cnf --lex --fix0 --half --pairs --row1=5,2
+c2_D4_52       refuted  proof     4551336 bytes  drat-trim VERIFIED in      7.4 s  vars 28228 clauses 103202  sha256 fd2569d36e8d05debc72ed273c03a06741f1be0be0679d6938b2c26f9f138640
+c2_D4_53        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_53.cnf --lex --fix0 --half --pairs --row1=5,3
+c2_D4_53       refuted  proof     8949630 bytes  drat-trim VERIFIED in     21.3 s  vars 28228 clauses 103202  sha256 b00189f810b24dff6e18d64ee2f22a9b6ba9012ae9820bd63ea00849f472c74d
+c2_D4_54        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_54.cnf --lex --fix0 --half --pairs --row1=5,4
+c2_D4_54       refuted  proof    24743437 bytes  drat-trim VERIFIED in    106.0 s  vars 28228 clauses 103202  sha256 d2808d42023f81fdaf4189e01b3c1a955801cc4dee2f28ee865b1d7417c75a30
+c2_D4_57        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_57.cnf --lex --fix0 --half --pairs --row1=5,7
+c2_D4_57       refuted  proof    14665950 bytes  drat-trim VERIFIED in     37.8 s  vars 28228 clauses 103202  sha256 c3754bc4c1137b092671fd615037a0b011381cb4a9329257b2bef4c7e6f42a82
+c2_D4_58        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_58.cnf --lex --fix0 --half --pairs --row1=5,8
+c2_D4_58       refuted  proof    20221318 bytes  drat-trim VERIFIED in     69.6 s  vars 28228 clauses 103202  sha256 8cce84899c552726a139e159e87e310d6b9101ac2c9b0eb10335a2f90b660327
+c2_D4_61        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_61.cnf --lex --fix0 --half --pairs --row1=6,1
+c2_D4_61       refuted  proof    19802482 bytes  drat-trim VERIFIED in     67.3 s  vars 28228 clauses 103202  sha256 a2a858e034875264b92e2bad887c226e927cb356a1884b3649ad280a02569e56
+c2_D4_62        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_62.cnf --lex --fix0 --half --pairs --row1=6,2
+c2_D4_62       refuted  proof     5808182 bytes  drat-trim VERIFIED in      9.3 s  vars 28228 clauses 103202  sha256 e8bbbf25974f05d599b8d0575d99aae72cb501112425fa9d1cedf6271b2c7a70
+c2_D4_63        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_63.cnf --lex --fix0 --half --pairs --row1=6,3
+c2_D4_63       refuted  proof     8948927 bytes  drat-trim VERIFIED in     24.3 s  vars 28228 clauses 103202  sha256 020d269fbc4906f3e0a5607eea4f8424d753df311403ef6c487cff5ee629606f
+c2_D4_64        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_64.cnf --lex --fix0 --half --pairs --row1=6,4
+c2_D4_64       refuted  proof    11321049 bytes  drat-trim VERIFIED in     36.2 s  vars 28228 clauses 103202  sha256 e6ca8a04baa8db7747d325d6693baed055c3fc46666e219fdcc524acf520d75b
+c2_D4_67        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_67.cnf --lex --fix0 --half --pairs --row1=6,7
+c2_D4_67       refuted  proof    25228978 bytes  drat-trim VERIFIED in    105.0 s  vars 28228 clauses 103202  sha256 7be6243807d81c2c38e7c0d07cac152e0edb2393fb8cde72b9b52dba6e833114
+c2_D4_68        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_68.cnf --lex --fix0 --half --pairs --row1=6,8
+c2_D4_68       refuted  proof     9312365 bytes  drat-trim VERIFIED in     22.7 s  vars 28228 clauses 103202  sha256 fa96d3fc7cd7fb14c822af93674219f2eb8ae70919fcc032ae244c11101350e6
+c2_D4_71        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_71.cnf --lex --fix0 --half --pairs --row1=7,1
+c2_D4_71       refuted  proof    15583530 bytes  drat-trim VERIFIED in     52.9 s  vars 28228 clauses 103202  sha256 00d32476858758a1d75111e069c1b70a68211dafd7b961ed4d48e584acecdfec
+c2_D4_72        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_72.cnf --lex --fix0 --half --pairs --row1=7,2
+c2_D4_72       refuted  proof     3050087 bytes  drat-trim VERIFIED in      3.3 s  vars 28228 clauses 103202  sha256 3e23f5d94b5d853503269ade32facc18d3a3dd74db8c7890809c3124e6142971
+c2_D4_73        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_73.cnf --lex --fix0 --half --pairs --row1=7,3
+c2_D4_73       refuted  proof     8524798 bytes  drat-trim VERIFIED in     20.5 s  vars 28228 clauses 103202  sha256 9ac940fb89b1a355c38e4661bfa2b88b12db4a0daef09b951bbaea3716f33f99
+c2_D4_74        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_74.cnf --lex --fix0 --half --pairs --row1=7,4
+c2_D4_74       refuted  proof    31207440 bytes  drat-trim VERIFIED in    136.3 s  vars 28228 clauses 103202  sha256 3f035eabc9ac6a58ef38ce746d1362bd98917bb08f794df4a109259715bacb63
+c2_D4_75        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_75.cnf --lex --fix0 --half --pairs --row1=7,5
+c2_D4_75       refuted  proof    14315818 bytes  drat-trim VERIFIED in     39.2 s  vars 28228 clauses 103202  sha256 46df2397201267732b229db9b2a5921a92a3e3a5f0febd0f9f4290aaf772b63f
+c2_D4_76        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_76.cnf --lex --fix0 --half --pairs --row1=7,6
+c2_D4_76       refuted  proof    22129664 bytes  drat-trim VERIFIED in    100.3 s  vars 28228 clauses 103202  sha256 6b86ed82d25d03985719736a8b1c3c84d4a09d65e37665473af77e64a28c2199
+c2_D4_81        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_81.cnf --lex --fix0 --half --pairs --row1=8,1
+c2_D4_81       refuted  proof    20208276 bytes  drat-trim VERIFIED in     78.6 s  vars 28228 clauses 103202  sha256 18ed9d901fb080ac1268b848ce5a0a50022e5f98c461f9ceb3172fbe737bbc3d
+c2_D4_82        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_82.cnf --lex --fix0 --half --pairs --row1=8,2
+c2_D4_82       refuted  proof     2884049 bytes  drat-trim VERIFIED in      2.8 s  vars 28228 clauses 103202  sha256 60e27c151757dec5f7780db476a14120e2c811bcca982c3c02842c2dfed0a6e1
+c2_D4_83        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_83.cnf --lex --fix0 --half --pairs --row1=8,3
+c2_D4_83       refuted  proof     7870088 bytes  drat-trim VERIFIED in     19.7 s  vars 28228 clauses 103202  sha256 d8b68e4b375fc10ceb08c827ce3961caaadbc933f386fa62024ffc0676bc8aea
+c2_D4_84        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_84.cnf --lex --fix0 --half --pairs --row1=8,4
+c2_D4_84       refuted  proof    14205819 bytes  drat-trim VERIFIED in     43.5 s  vars 28228 clauses 103202  sha256 b0157b6691d20dfaaaa895e4d42073e4bdbc765738d085f6253026fc54b04839
+c2_D4_85        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_85.cnf --lex --fix0 --half --pairs --row1=8,5
+c2_D4_85       refuted  proof    21638234 bytes  drat-trim VERIFIED in     55.5 s  vars 28228 clauses 103202  sha256 7de5c5119f94756a51e8dc2f2ade3aa716b055b14b7490288cc1d6753ae9accb
+c2_D4_86        encd.py 9 3 (12)(34)(56)(78) 4 cnf/c2_D4_86.cnf --lex --fix0 --half --pairs --row1=8,6
+c2_D4_86       refuted  proof    10513636 bytes  drat-trim VERIFIED in     24.4 s  vars 28228 clauses 103202  sha256 3a3a4f85a7159c9f24828d5cc6bb3cc7aa72a9e12732c0ace195e99820d68f58
